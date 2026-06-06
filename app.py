@@ -1,6 +1,26 @@
-from flask import Flask
+from flask import Flask, send_from_directory
 
 app = Flask(__name__)
+
+@app.route('/photo1.jpg')
+def photo1():
+    return send_from_directory('.', 'photo1.jpg')
+
+@app.route('/photo2.jpg')
+def photo2():
+    return send_from_directory('.', 'photo2.jpg')
+
+@app.route('/photo3.jpg')
+def photo3():
+    return send_from_directory('.', 'photo3.jpg')
+
+@app.route('/photo4.jpeg')
+def photo4():
+    return send_from_directory('.', 'photo4.jpeg')
+
+@app.route('/photo5.jpeg')
+def photo5():
+    return send_from_directory('.', 'photo5.jpeg')
 
 @app.route("/")
 def home():
@@ -121,11 +141,11 @@ Happy Bestie Day ❤️🌸
 </p>
 
 <div class="gallery">
-<img src="/photo1.jpg">
-<img src="/photo2.jpg">
-<img src="/photo3.jpg">
-<img src="/photo4.jpeg">
-<img src="/photo5.jpeg">
+<img src="/static/photo1.jpg">
+<img src="/static/photo2.jpg">
+<img src="/static/photo3.jpg">
+<img src="/static/photo4.jpeg">
+<img src="/static/photo5.jpeg">
 </div>
 
 <h2 style="margin-top:30px;">
