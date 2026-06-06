@@ -141,11 +141,11 @@ Happy Bestie Day ❤️🌸
 </p>
 
 <div class="gallery">
-<img src="/static/photo1.jpg">
-<img src="/static/photo2.jpg">
-<img src="/static/photo3.jpg">
-<img src="/static/photo4.jpeg">
-<img src="/static/photo5.jpeg">
+<img src="/photo1.jpg">
+<img src="/photo2.jpg">
+<img src="/photo3.jpg">
+<img src="/photo4.jpeg">
+<img src="/photo5.jpeg">
 </div>
 
 <h2 style="margin-top:30px;">
